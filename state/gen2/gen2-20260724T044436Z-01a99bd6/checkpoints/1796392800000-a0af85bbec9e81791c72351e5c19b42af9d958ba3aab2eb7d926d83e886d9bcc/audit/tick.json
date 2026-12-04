@@ -1,0 +1,143 @@
+{
+  "bots": [
+    {
+      "acted": true,
+      "bot_id": "momentum_BTCUSDT",
+      "cash": 10742.995815488985,
+      "equity": 9861.63032255755,
+      "last_bar_ts": 1796392800000,
+      "last_price": 51394.4,
+      "position": -0.017149056958179,
+      "realized_pnl": 131.584294927855,
+      "recon_residual": 1.0913936421275139e-11,
+      "strategy": "momentum",
+      "symbol": "BTCUSDT",
+      "total_commission": 264.5728982063146
+    },
+    {
+      "acted": true,
+      "bot_id": "momentum_ETHUSDT",
+      "cash": 9862.877757506058,
+      "equity": 9862.877757506058,
+      "last_bar_ts": 1796392800000,
+      "last_price": 1564.08,
+      "position": 0.0,
+      "realized_pnl": 37.11666318037469,
+      "recon_residual": 7.275957614183426e-12,
+      "strategy": "momentum",
+      "symbol": "ETHUSDT",
+      "total_commission": 158.95337808814705
+    },
+    {
+      "acted": true,
+      "bot_id": "rsi_BTCUSDT",
+      "cash": 9267.098990126751,
+      "equity": 9559.30027331033,
+      "last_bar_ts": 1796392800000,
+      "last_price": 51394.4,
+      "position": 0.005685469295946202,
+      "realized_pnl": -238.5687177209808,
+      "recon_residual": 3.637978807091713e-12,
+      "strategy": "rsi",
+      "symbol": "BTCUSDT",
+      "total_commission": 204.14658779454615
+    },
+    {
+      "acted": true,
+      "bot_id": "rsi_ETHUSDT",
+      "cash": 9619.285714950714,
+      "equity": 10084.550539150909,
+      "last_bar_ts": 1796392800000,
+      "last_price": 1564.08,
+      "position": 0.29746868715167635,
+      "realized_pnl": 273.0237218792227,
+      "recon_residual": 7.275957614183426e-12,
+      "strategy": "rsi",
+      "symbol": "ETHUSDT",
+      "total_commission": 188.22764007445227
+    },
+    {
+      "acted": true,
+      "bot_id": "donchian_BTCUSDT",
+      "cash": 11057.597653171673,
+      "equity": 9458.222218298197,
+      "last_bar_ts": 1796392800000,
+      "last_price": 51394.4,
+      "position": -0.031119644063817762,
+      "realized_pnl": 31.922561446413823,
+      "recon_residual": 3.637978807091713e-12,
+      "strategy": "donchian",
+      "symbol": "BTCUSDT",
+      "total_commission": 502.1954642761764
+    },
+    {
+      "acted": true,
+      "bot_id": "donchian_ETHUSDT",
+      "cash": 9121.786033192533,
+      "equity": 9121.786033192533,
+      "last_bar_ts": 1796392800000,
+      "last_price": 1564.08,
+      "position": 0.0,
+      "realized_pnl": -418.4991020988055,
+      "recon_residual": 9.094947017729282e-12,
+      "strategy": "donchian",
+      "symbol": "ETHUSDT",
+      "total_commission": 432.9227383990471
+    },
+    {
+      "acted": true,
+      "bot_id": "bollinger_BTCUSDT",
+      "cash": 8489.76258943546,
+      "equity": 8489.76258943546,
+      "last_bar_ts": 1796392800000,
+      "last_price": 51394.4,
+      "position": 0.0,
+      "realized_pnl": -512.0378912770436,
+      "recon_residual": 1.8189894035458565e-12,
+      "strategy": "bollinger",
+      "symbol": "BTCUSDT",
+      "total_commission": 977.3043435162062
+    },
+    {
+      "acted": true,
+      "bot_id": "bollinger_ETHUSDT",
+      "cash": 8449.60369071159,
+      "equity": 8449.60369071159,
+      "last_bar_ts": 1796392800000,
+      "last_price": 1564.08,
+      "position": 0.0,
+      "realized_pnl": -740.159550535275,
+      "recon_residual": 1.8189894035458565e-11,
+      "strategy": "bollinger",
+      "symbol": "ETHUSDT",
+      "total_commission": 792.6756965392318
+    }
+  ],
+  "code": {
+    "implementation_commit": "977f0ebe9eebf3d569bf87a02ca9d712aa4c911b",
+    "source_file_count": 58,
+    "source_hash_algorithm": "python-source-canonical-sha256",
+    "source_hash_version": 2,
+    "source_inventory_sha256": "c8585457a8c0ab2ee571c03bd75248e640d929d9212ba7258d486d3747e8b283",
+    "source_tree_sha256": "507bae775c0d533dd588555d4355c1fb1e6f698e1329f1a7ff06e239e96c0699"
+  },
+  "cost_model": {
+    "commission_pct": 0.001,
+    "fill_at": "close",
+    "min_notional": 10.0,
+    "slippage_bps": 2.0
+  },
+  "decision_epoch_ms": 1796392800000,
+  "dry_run": false,
+  "experiment_id": "gen2-20260724T044436Z-01a99bd6",
+  "generation": "gen2",
+  "idempotency_key": "gen2-20260724T044436Z-01a99bd6:1796392800000",
+  "prior_checkpoint": "1796389200000-34bd3b17261996a17265f06f3bb54e1af11ed8522da367cecb7f8b837b928782",
+  "published_utc": "2026-12-04T15:23:27.686098+00:00",
+  "schema_version": 2,
+  "snapshot_missing": {
+    "BTCUSDT": 0,
+    "ETHUSDT": 0
+  },
+  "snapshot_sha256": "a0af85bbec9e81791c72351e5c19b42af9d958ba3aab2eb7d926d83e886d9bcc"
+}
