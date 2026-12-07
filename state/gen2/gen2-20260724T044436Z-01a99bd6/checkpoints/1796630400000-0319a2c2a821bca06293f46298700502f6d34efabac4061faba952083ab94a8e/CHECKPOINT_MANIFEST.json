@@ -1,0 +1,39 @@
+{
+  "artifacts": {
+    "audit/tick.json": "33affbe9bbfc39eb5b9487d03f40e379b3be1af63655e19268ed4a8f7e0de3db",
+    "bots/bollinger_BTCUSDT.json": "eb6375fc22c860c651b905034fc98436f860cc0bf37ae7cdf8932ac7d96de496",
+    "bots/bollinger_ETHUSDT.json": "d62e8304b987ff92cbb6d0645f065cf2eb8d9ffd4c37ed9f1225bd1afe17724d",
+    "bots/donchian_BTCUSDT.json": "3e6526ef9f30b7060da336abcc62cd8da4607a8ebb46cf22b6bb4ee72c2aac71",
+    "bots/donchian_ETHUSDT.json": "d8f312d62ca22e885a811bf36531b74516466cbe3d6cf99c62dde0ea22c93e23",
+    "bots/momentum_BTCUSDT.json": "bb73815bcf2d33db8c5035b715dc50f862048c743ab16042e9294f83142f389e",
+    "bots/momentum_ETHUSDT.json": "d07e7e206acb968c5a208133c62bf984944a8241729ea0a7e4fbb466a12325dc",
+    "bots/rsi_BTCUSDT.json": "63e1ce14cfe41009d6a419f43e2261b969f1f060526e0a5352ea802351647992",
+    "bots/rsi_ETHUSDT.json": "c772af8e4ea2bca292d79d0736ddddb934044cd59e6b8f26affdf0c9cf9d6e1a",
+    "market_snapshot.json": "1594b252341ee4d8db7fa72994297b7a9f8363063ee06058b1e82d949c6a2e57",
+    "run_status.json": "03e39b344a84f2b146b5c0fd5d68cc3ebf624d9714841b6d18e3a6a49f2ce1fa"
+  },
+  "boundary_epoch": 1796630400000,
+  "checkpoint": "1796630400000-0319a2c2a821bca06293f46298700502f6d34efabac4061faba952083ab94a8e",
+  "code": {
+    "implementation_commit": "977f0ebe9eebf3d569bf87a02ca9d712aa4c911b",
+    "source_file_count": 58,
+    "source_hash_algorithm": "python-source-canonical-sha256",
+    "source_hash_version": 2,
+    "source_inventory_sha256": "c8585457a8c0ab2ee571c03bd75248e640d929d9212ba7258d486d3747e8b283",
+    "source_tree_sha256": "507bae775c0d533dd588555d4355c1fb1e6f698e1329f1a7ff06e239e96c0699"
+  },
+  "cost_model": {
+    "commission_pct": 0.001,
+    "fill_at": "close",
+    "min_notional": 10.0,
+    "slippage_bps": 2.0
+  },
+  "created_utc": "2026-12-07T09:23:31.446228+00:00",
+  "dry_run": false,
+  "experiment_id": "gen2-20260724T044436Z-01a99bd6",
+  "generation": "gen2",
+  "idempotency_key": "gen2-20260724T044436Z-01a99bd6:1796630400000",
+  "prior_checkpoint": "1796626800000-a60418e8dc0a2ec5b08713b283aabc247fc56c0537cbdba3af8b8db754af7b57",
+  "schema_version": 2,
+  "snapshot_sha256": "0319a2c2a821bca06293f46298700502f6d34efabac4061faba952083ab94a8e"
+}
